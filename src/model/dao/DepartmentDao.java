@@ -1,14 +1,14 @@
 package model.dao;
 
-import model.entities.Departament;
+import model.entities.Department;
 
 import java.util.List;
 
 public interface DepartmentDao {
 
-    void insert(Departament obj);
-    void update(Departament obj);
+    void insert(Department obj);
+    void update(Department obj);
     void deletedById(Integer id);
-    Departament fincById(Integer id);
-    List<Departament> findAll();
+    Department fincById(Integer id);
+    List<Department> findAll();
 }
