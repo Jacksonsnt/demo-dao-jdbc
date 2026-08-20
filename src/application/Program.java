@@ -8,9 +8,12 @@ import model.entities.Seller;
 import java.nio.channels.SelectableChannel;
 import java.util.Date;
 import java.util.List;
+import java.util.Scanner;
 
 public class Program {
     public static void main(String[] args){
+
+        Scanner sc = new Scanner(System.in);
 
         SellerDao sellerDao = DaoFactory.createSellerDao();
         System.out.println("=== TEST 1: seller findByID ====");
@@ -40,5 +43,12 @@ public class Program {
         seller.setName("Marth Waine");
         sellerDao.update(seller);
         System.out.println("update completed");
+
+        System.out.println("=== TEST 5: seller Delet ====");
+        System.out.println("Digite um id:");
+        int id = sc.nextInt();
+        sellerDao.deletedById(id);
+        System.out.println("Delete completed");
+        sc.close();
     }
 }
