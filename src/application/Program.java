@@ -35,5 +35,10 @@ public class Program {
         sellerDao.insert(newSeller);
         System.out.println("inserted! new id = "+newSeller.getId());
 
+        System.out.println("=== TEST 5: seller Update ====");
+        seller = sellerDao.findById(1);
+        seller.setName("Marth Waine");
+        sellerDao.update(seller);
+        System.out.println("update completed");
     }
 }
