@@ -29,5 +29,11 @@ public class Program {
         for (Seller obj: list){
             System.out.println(obj);
         }
+
+        System.out.println("=== TEST 4: seller Insert ====");
+        Seller newSeller = new Seller(0,"Greg","greg@gmail.com",new Date(),2000.00,department);
+        sellerDao.insert(newSeller);
+        System.out.println("inserted! new id = "+newSeller.getId());
+
     }
 }
